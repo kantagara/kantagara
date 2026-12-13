@@ -1,6 +1,6 @@
 # Nikola Garabandić
 
-I build mobile SDKs at [Fireblocks](https://www.fireblocks.com/blog/fireblocks-acquires-dynamic) and created [DotNative](https://github.com/kantagara/DotNative), a C# UI framework with a Rust core. I’ve worked on both sides of an SDK, shipping games and apps and building tools other developers use.
+I build mobile SDKs at [Fireblocks](https://www.fireblocks.com/blog/fireblocks-acquires-dynamic) and created [DotNative](https://github.com/kantagara/DotNative), a C# UI framework with a Rust core that runs on iOS, Android, macOS, Windows and Linux. I’ve worked on both sides of an SDK, shipping games and apps and building tools other developers use.
 
 [Portfolio](https://garabandic.com/) · [Résumé](https://garabandic.com/resume/) · [Email me](mailto:nikola@garabandic.com)
 
@@ -18,7 +18,7 @@ In DotNative, a C# component describes the screen. A [binary protocol](https://g
 
 **[Unity game development](https://garabandic.com/unity-game-development/)**
 
-I worked on Isonzo, Tannenberg and Verdun at BlackMill Games. I teach deterministic multiplayer with Photon Quantum 3. My [Unity course project](https://github.com/kantagara/Udemy-Quantum-3-Beginner) includes a [C# movement system](https://github.com/kantagara/Udemy-Quantum-3-Beginner/blob/master/Assets/QuantumUser/Simulation/Systems/CharacterMovableSystem.cs) that handles player movement and facing independently.
+I worked on Isonzo, Tannenberg and Verdun at BlackMill Games. I teach deterministic multiplayer with Photon Quantum 3 and published the [Unity course project](https://github.com/kantagara/Udemy-Quantum-3-Beginner).
 
 **[Mobile SDK development](https://garabandic.com/mobile-sdk-development/) and [blockchain integrations](https://garabandic.com/blockchain-development/)**
 

@@ -22,7 +22,7 @@ I worked on Isonzo, Tannenberg and Verdun at BlackMill Games. I teach determinis
 
 **[Mobile SDK development](https://garabandic.com/mobile-sdk-development/) and [blockchain integrations](https://garabandic.com/blockchain-development/)**
 
-At Dynamic, now part of Fireblocks, I built Swift and Kotlin embedded wallet SDKs and took over the Flutter SDK. My Web3 work includes EVM and Solana signing flows and the [ChainSafe Unity SDK](https://github.com/ChainSafe/web3.unity). For a public example of cross-platform API design, [DotNative.SecureStorage](https://github.com/kantagara/DotNative.SecureStorage) exposes native storage through one C# interface.
+At Dynamic, now part of Fireblocks, I built Swift and Kotlin embedded wallet SDKs and took over the Flutter SDK. I worked on EVM and Solana signing flows. At ChainSafe I led the [Unity SDK](https://github.com/ChainSafe/web3.unity) team, wrote Solidity smart contracts and contributed to gas optimization. For a public example of cross-platform API design, [DotNative.SecureStorage](https://github.com/kantagara/DotNative.SecureStorage) exposes native storage through one C# interface.
 
 **[Flutter and Dart](https://garabandic.com/flutter-development/)**
 

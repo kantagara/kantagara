@@ -24,4 +24,6 @@ I built Fali Nam Igrač with Flutter, BLoC, Cubit, go_router and a C# backend. M
 
 ## Working together
 
-I grew a studio team from one engineer to four as founding CTO and led the Unity Gaming SDK team at ChainSafe. I work remotely in English and welcome conversations with teams worldwide about [founding engineer](https://garabandic.com/founding-engineer/) and [technical leadership roles](https://garabandic.com/engineering-leadership/).
+I grew a studio team from one engineer to four as founding CTO and led the Unity Gaming SDK team at ChainSafe. You can read about my [founding engineer experience](https://garabandic.com/founding-engineer/) and [technical leadership](https://garabandic.com/engineering-leadership/).
+
+I work full-time at Fireblocks. I’m open to remote, part-time projects only.
